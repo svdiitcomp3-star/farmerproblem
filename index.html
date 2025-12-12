@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Farmer Report — S A Krishnamoorthy</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#f5fafc;
+      color:#0f172a;
+      padding:20px;
+    }
+    .container{
+      max-width:1100px;
+      margin:auto;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      margin-bottom:25px;
+      animation:fade 0.7s ease;
+    }
+    .logo{
+      width:70px;height:70px;
+      border-radius:14px;
+      background:linear-gradient(135deg,#0ea5a4,#38bdf8);
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:700;font-size:1.3rem;
+      transform:rotate(-6deg);
+      box-shadow:0 8px 22px rgba(0,0,0,0.15);
+    }
+    h1{font-size:1.7rem;}
+    .grid{
+      display:grid;
+      grid-template-columns:1fr 340px;
+      gap:20px;
+    }
+    @media(max-width:880px){
+      .grid{grid-template-columns:1fr;}
+    }
+    .card{
+      background:white;
+      padding:18px;
+      border-radius:14px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.07);
+      animation:fade 0.7s ease;
+    }
+    .farmer{
+      display:flex;gap:14px;align-items:center;
+    }
+    .avatar{
+      width:70px;height:70px;
+      border-radius:12px;
+      overflow:hidden;
+      background:#e0f2fe;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .avatar img{
+      width:100%;height:100%;object-fit:cover;
+    }
+    .problems{margin-top:16px;display:flex;flex-direction:column;gap:10px;}
+    .problem{
+      display:flex;gap:12px;
+      padding:12px;
+      border-radius:10px;
+      background:#f8fafc;
+      transition:0.2s;
+    }
+    .problem:hover{transform:translateY(-3px);}
+    .bullet{
+      min-width:40px;height:40px;
+      display:grid;place-items:center;
+      border-radius:10px;
+      background:#ccfbf1;color:#065f46;font-weight:700;
+    }
+    .award-box{
+      background:linear-gradient(180deg,#fff7ed,#ffedd5);
+      padding:14px;
+      border-radius:12px;
+      border:1px solid #fcd34d;
+      display:flex;gap:12px;align-items:center;
+    }
+    .medal{
+      width:60px;height:60px;border-radius:12px;
+      background:linear-gradient(180deg,#f59e0b,#b45309);
+      display:grid;place-items:center;
+      font-size:1.4rem;color:white;font-weight:700;
+      box-shadow:0 8px 22px rgba(0,0,0,0.25);
+    }
+    @keyframes fade{
+      from{opacity:0;transform:translateY(8px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo">FK</div>
+    <div>
+      <h1>Farmer Report — S A Krishnamoorthy</h1>
+      <p style="color:#475569;margin-top:6px;">Problems identified & award recognition</p>
+    </div>
+  </header>
+
+  <main class="grid">
+
+    <!-- LEFT -->
+    <section class="card">
+      <div class="farmer">
+        <div class="avatar">
+          <!-- ADDING IMAGE.PNG HERE -->
+          <img src="image.png" alt="Farmer Image">
+        </div>
+        <div>
+          <strong style="font-size:1.1rem;">S A Krishnamoorthy</strong>
+          <br>
+          <small style="color:#64748b;">Farmer • Tamil Nadu</small>
+        </div>
+      </div>
+
+      <h3 style="margin-top:18px;margin-bottom:10px;">Identified Problems</h3>
+      <div class="problems">
+
+        <div class="problem">
+          <div class="bullet">1</div>
+          <div>
+            <h4>Peacocks damaging crops</h4>
+            <p style="color:#475569;">Peacocks enter the farmland and destroy crop yield.</p>
+          </div>
+        </div>
+
+        <div class="problem">
+          <div class="bullet">2</div>
+          <div>
+            <h4>Pigs destroying non-mature crops</h4>
+            <p style="color:#475569;">Wild pigs stomp over young plants and cause heavy damage.</p>
+          </div>
+        </div>
+
+        <div class="problem">
+          <div class="bullet">3</div>
+          <div>
+            <h4>Motor room wire theft</h4>
+            <p style="color:#475569;">Electrical wires from the motor shed are frequently stolen.</p>
+          </div>
+        </div>
+
+        <div class="problem">
+          <div class="bullet">4</div>
+          <div>
+            <h4>High cost of pesticides</h4>
+            <p style="color:#475569;">Pesticides are expensive and increase the cost of crop protection.</p>
+          </div>
+        </div>
+
+        <div class="problem">
+          <div class="bullet">5</div>
+          <div>
+            <h4>Water shortage in summer</h4>
+            <p style="color:#475569;">Scarcity of water during summer causes motors to run dry and get damaged.</p>
+          </div>
+        </div>
+
+        <div class="problem">
+          <div class="bullet">6</div>
+          <div>
+            <h4>Micro-pest attack & soil issues</h4>
+            <p style="color:#475569;">Micro-pest attacks occur, and continuous pesticide use reduces soil fertility.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RIGHT -->
+    <aside>
+
+      <div class="card">
+        <h3>Award Recognition</h3>
+
+        <div class="award-box" style="margin-top:12px;">
+          <div class="medal">🏅</div>
+          <div>
+            <strong>Uzhavarukku Vandhanai Seyvom – 2019</strong>
+            <br>
+            <small style="color:#475569;">Presented in appreciation of contribution to agriculture.</small>
+          </div>
+        </div>
+
+        <p style="color:#475569;margin-top:12px;">
+          This honour highlights the farmer’s dedication, hard work, and positive role in the agricultural community.
+        </p>
+      </div>
+
+    </aside>
+
+  </main>
+
+</div>
+</body>
+</html>
